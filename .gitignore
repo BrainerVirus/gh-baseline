@@ -1,0 +1,6 @@
+bin/
+/gh-baseline
+/gh-baseline.exe
+*.test
+coverage.out
+/dist/
